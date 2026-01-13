@@ -1,0 +1,5 @@
+from rest_framework import serializers
+from organization .models import Organization,Address
+
+class AddressSerializer(serializers.ModelSerializer):
+    class

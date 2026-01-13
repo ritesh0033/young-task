@@ -1,0 +1,6 @@
+from rest_framework import serializers
+from organization .models import Organization,Address
+
+class cAddressSerializer(serializers.ModelSerializer):
+    class Meta:
+        mo
